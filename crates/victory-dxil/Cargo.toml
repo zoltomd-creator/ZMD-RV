@@ -1,0 +1,13 @@
+[package]
+name = "victory-dxil"
+description = "Pure-Rust LLVM 3.7 / DXIL bitcode IR, optimization passes, and DXBC container serializer."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true
